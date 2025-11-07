@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book Bus: Sullia ? Bengaluru (8?12 PM)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+  <meta name="description" content="Quick open redBus for Sullia to Bengaluru with 8?12 PM filter." />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Book Bus: Sullia ? Bengaluru</h1>
+      <p class="subtitle">Target departure window: 20:00?00:00</p>
+    </header>
+
+    <section class="card">
+      <form id="trip-form" class="form">
+        <div class="row">
+          <label>
+            From
+            <input id="from" name="from" value="Sullia" autocomplete="off" required />
+          </label>
+          <label>
+            To
+            <input id="to" name="to" value="Bengaluru" autocomplete="off" required />
+          </label>
+        </div>
+        <div class="row">
+          <label>
+            Date
+            <input id="date" name="date" type="date" required />
+          </label>
+          <label>
+            Window
+            <select id="window" name="window">
+              <option value="20:00-00:00" selected>20:00?00:00</option>
+              <option value="18:00-22:00">18:00?22:00</option>
+              <option value="22:00-02:00">22:00?02:00</option>
+            </select>
+          </label>
+        </div>
+        <div class="actions">
+          <button id="open-redbus" type="button" class="primary">Open redBus</button>
+          <button id="copy-details" type="button" class="secondary">Copy Trip Details</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="tips">
+      <h2>Notes</h2>
+      <ul>
+        <li>redBus opens in a new tab with Sullia ? Bengaluru and your date prefilled.</li>
+        <li>Use time filters on redBus to select 8?12 PM departures.</li>
+        <li>If the direct link fails, try the alternate link shown below.</li>
+      </ul>
+    </section>
+
+    <section class="card alt-links" id="alt-links" hidden>
+      <h3>Alternate links</h3>
+      <ul id="alt-list"></ul>
+    </section>
+
+    <footer class="footer">
+      <small>Helper tool for quickly opening redBus search. Not affiliated with redBus.</small>
+    </footer>
+  </main>
+  <script src="/script.js"></script>
+</body>
+</html>
